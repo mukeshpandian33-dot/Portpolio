@@ -1,0 +1,49 @@
+/* "Building skills" screen: animated background, flip cards, typing line */
+#about>.about{flex:1 0 auto;margin-block:0;position:relative;isolation:isolate;grid-template-columns:1fr 1fr;grid-template-rows:auto auto;align-content:center;column-gap:64px;row-gap:18px}
+#about .section-label{grid-column:1/-1}
+#about .about-content{align-self:center}
+#about h2 span{display:inline-block;background:linear-gradient(100deg,var(--accent),var(--blue),#c29aff,var(--accent));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:shimmer 7s linear infinite}
+.about-side{align-self:center;display:flex;flex-direction:column;gap:34px;min-width:0}
+
+/* cards: the wrapper floats, the button tilts, the faces flip */
+.sk-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.sk{animation:float 6s ease-in-out infinite;animation-delay:calc(var(--i)*-1.5s);perspective:900px;min-width:0}
+.sk:nth-child(even){margin-top:26px;margin-bottom:-26px}
+.sk-card{--c:var(--accent);display:grid;width:100%;height:100%;min-height:160px;padding:0;border:0;background:none;color:var(--ink);font:inherit;text-align:left;cursor:pointer;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.sk-card.blue{--c:var(--blue)}.sk-card.purple{--c:#c29aff}.sk-card.gold{--c:#ffd37c}
+.sk-face{grid-area:1/1;display:flex;flex-direction:column;justify-content:space-between;gap:10px;padding:20px;border-radius:16px;border:1px solid color-mix(in srgb,var(--c) 35%,transparent);background:linear-gradient(145deg,color-mix(in srgb,var(--c) 14%,#101a29),#0d1828 70%);box-shadow:0 18px 40px #0007;backface-visibility:hidden;-webkit-backface-visibility:hidden;transition:border-color .3s,box-shadow .3s}
+.sk-front i{font-style:normal;font-size:2rem;width:54px;height:54px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,var(--c) 18%,transparent);transition:transform .4s}
+.sk-front strong{font:600 1.05rem/1.25 'Space Grotesk',sans-serif}
+.sk-front small{position:absolute;top:16px;right:16px;color:var(--c);font-size:.68rem;letter-spacing:1px}
+.sk-back{transform:rotateY(180deg);justify-content:center;font-size:.92rem;line-height:1.55;border-color:var(--c)}
+.sk-card[aria-pressed=true]{transform:rotateY(180deg)}
+.sk:hover,.sk:focus-within{animation-play-state:paused}
+.sk:hover .sk-face{border-color:var(--c);box-shadow:0 22px 45px #0009,0 0 30px color-mix(in srgb,var(--c) 30%,transparent)}
+.sk:hover i{transform:scale(1.15) rotate(-8deg)}
+@media(hover:hover){.sk:hover .sk-card{transform:rotateY(180deg)}}
+
+.terminal{align-self:flex-start;margin-top:14px;font:.9rem ui-monospace,Consolas,monospace;border:1px solid var(--line);border-radius:10px;background:#0b1421;padding:11px 18px;min-width:300px}
+.terminal span{color:var(--accent);margin-right:6px}.terminal b{font-weight:400;color:#cbd6e3}
+.terminal em{display:inline-block;width:8px;height:1.1em;margin-left:4px;vertical-align:text-bottom;background:var(--accent);animation:blink 1s steps(1) infinite}
+
+/* soft glows and code symbols drifting behind the content */
+.about-bg{position:absolute;inset:0 calc(50% - 50vw);overflow:hidden;z-index:-1;pointer-events:none}
+.about-bg i{position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,#7cf0c51f,transparent 68%);left:-60px;bottom:-80px;animation:drift 14s ease-in-out infinite alternate}
+.about-bg i+i{left:auto;right:-40px;bottom:auto;top:-60px;background:radial-gradient(circle,#79a9ff29,transparent 68%);animation-delay:-7s}
+.about-bg span{position:absolute;font:600 2rem ui-monospace,Consolas,monospace;color:#79a9ff38;animation:wander 9s ease-in-out infinite}
+.about-bg span:nth-of-type(1){left:7%;bottom:14%}.about-bg span:nth-of-type(2){left:46%;top:9%;animation-delay:-2s}.about-bg span:nth-of-type(3){right:6%;bottom:11%;animation-delay:-4s}.about-bg span:nth-of-type(4){left:38%;bottom:6%;animation-delay:-6s}
+
+/* entrance, replayed each time the screen scrolls into view */
+#about.animate :is(.section-label,h2,p){transition:opacity .7s,translate .7s cubic-bezier(.2,.8,.2,1)}
+#about.animate .sk{transition:opacity .6s calc(.2s + var(--i)*.12s),scale .7s calc(.2s + var(--i)*.12s) cubic-bezier(.2,1.4,.4,1)}
+#about.animate:not(.in) :is(.section-label,h2,p){opacity:0;translate:-40px 0;transition:none}
+#about.animate:not(.in) .sk{opacity:0;scale:.6;transition:none}
+#about.animate .about-content p{transition-delay:.15s}#about.animate .about-content p+p{transition-delay:.3s}
+
+@keyframes shimmer{to{background-position:-300% 0}}
+@keyframes blink{50%{opacity:0}}
+@keyframes drift{to{translate:80px -40px;scale:1.2}}
+@keyframes wander{50%{translate:14px -22px;rotate:12deg}}
+
+@media(max-width:850px){#about>.about{grid-template-columns:1fr;row-gap:14px}.sk:nth-child(even){margin:0}.about-side{gap:14px}.sk-card{min-height:122px}.sk-face{padding:14px}.sk-front i{width:40px;height:40px;font-size:1.4rem}}
+@media(max-width:650px){#about h2{margin-bottom:12px}#about .about-content p{font-size:.88rem;line-height:1.55;margin-bottom:8px}.sk-front strong{font-size:.9rem}.sk-back{font-size:.8rem}.sk-front small{display:none}.terminal{display:none}.about-bg span{display:none}}

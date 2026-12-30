@@ -1,0 +1,80 @@
+/* Character-led navigation guide */
+.cosmic-guide{position:fixed;right:clamp(12px,2.2vw,32px);bottom:12px;z-index:1000;width:clamp(112px,14vw,178px);display:flex;flex-direction:column;align-items:center;gap:8px;pointer-events:none;perspective:900px}
+.guide-character,.guide-actions,.guide-bubble{pointer-events:auto}
+.guide-bubble{position:relative;width:max-content;max-width:min(270px,78vw);padding:11px 14px;border:1px solid #bd75ff99;border-radius:15px 15px 15px 4px;background:linear-gradient(145deg,#211034ed,#090711f2);color:#f7eaff;font:600 12px/1.45 'DM Sans',sans-serif;box-shadow:0 8px 30px #8b35e855, inset 0 0 18px #9a43d51c;opacity:0;transform:translateY(8px) scale(.96);transition:.28s ease;text-align:center}
+.cosmic-guide:hover .guide-bubble,.cosmic-guide.is-speaking .guide-bubble{opacity:1;transform:none}
+.guide-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:5px;max-width:220px;opacity:0;transform:translateY(8px);transition:.25s ease}
+.cosmic-guide:hover .guide-actions,.cosmic-guide:focus-within .guide-actions{opacity:1;transform:none}
+.guide-actions a{font:600 10px 'DM Sans',sans-serif;text-decoration:none;color:#ead7ff;background:#170d25eF;border:1px solid #9d54d77a;border-radius:999px;padding:5px 8px;transition:.2s}
+.guide-actions a:hover,.guide-actions a[aria-current="location"]{background:#8b38c7;color:white;box-shadow:0 0 14px #b75cff88}
+.guide-character{position:relative;width:100%;height:clamp(145px,19vw,235px);border:0;background:transparent;cursor:pointer;transform-style:preserve-3d;animation:guide-float 4.5s ease-in-out infinite;filter:drop-shadow(0 14px 22px #000b);transition:transform .25s ease}
+.guide-character img{position:relative;z-index:2;width:100%;height:100%;object-fit:contain;object-position:center bottom;transform:translateZ(24px);transition:transform .25s ease}
+.guide-character:hover{transform:rotateY(-9deg) rotateX(5deg) translateY(-5px)}
+.guide-character:focus-visible{outline:2px solid #d6a0ff;outline-offset:4px;border-radius:20px}
+.guide-aura{position:absolute;z-index:0;width:82%;height:58%;left:9%;bottom:2%;border-radius:50%;background:radial-gradient(ellipse,#a53cff66,transparent 70%);filter:blur(12px);animation:aura-pulse 3s ease-in-out infinite}
+.guide-stone{position:absolute;z-index:3;right:10%;top:38%;display:grid;place-items:center;width:25px;height:25px;border-radius:8px;color:#fff;background:radial-gradient(circle at 30% 25%,#f2caff,#ad36ff 48%,#481078);box-shadow:0 0 12px #bd57ff,0 0 30px #9a38ff;animation:stone-pulse 1.8s ease-in-out infinite}
+.guide-hint{font:700 8px 'Space Grotesk',sans-serif;letter-spacing:1.2px;color:#cba5e8;text-shadow:0 2px 8px #000;text-align:center;opacity:.8}
+@keyframes guide-float{0%,100%{translate:0 0}50%{translate:0 -8px}}
+@keyframes aura-pulse{50%{opacity:.55;scale:1.15}}
+@keyframes stone-pulse{50%{box-shadow:0 0 18px #e5b0ff,0 0 42px #9a38ff;scale:1.12}}
+@media(max-width:650px){.cosmic-guide{right:6px;bottom:7px;width:104px;gap:5px}.guide-character{height:132px}.guide-actions{max-width:170px}.guide-actions a{font-size:9px;padding:4px 6px}.guide-bubble{font-size:10px;padding:8px 10px}.guide-hint{font-size:7px}}
+@media(prefers-reduced-motion:reduce){.guide-character,.guide-aura,.guide-stone{animation:none}}
+
+/* Hero composition: cosmic titan beside the portfolio owner's portrait */
+.hero-visual.power-hero{overflow:visible}
+.hero-visual.power-hero .cosmic-titan{
+  left:-42px; right:auto; bottom:-42px;
+  width:min(410px,78%); height:535px;
+  z-index:4; transform:translate3d(var(--titan-x,0px),var(--titan-y,0px),0) rotateY(var(--titan-ry,0deg));
+}
+.hero-visual.power-hero .photo-frame{
+  right:8px; bottom:12px; z-index:7;
+  width:178px; height:218px;
+  transform:translate3d(var(--profile-x,0px),var(--profile-y,0px),0) rotateY(var(--ry,0deg));
+}
+.hero-visual.power-hero .power-core{display:none!important}
+@media(max-width:900px){
+ .hero-visual.power-hero .cosmic-titan{left:-12px;width:68%;height:470px;bottom:-20px}
+ .hero-visual.power-hero .photo-frame{right:0;width:145px;height:180px}
+}
+@media(max-width:560px){
+ .hero-visual.power-hero{height:430px}
+ .hero-visual.power-hero .cosmic-titan{left:-5px;width:72%;height:390px;bottom:-5px}
+ .hero-visual.power-hero .photo-frame{right:0;width:118px;height:150px;bottom:8px}
+}
+
+/* Keep the profile portrait completely clear: move the info card away from the face. */
+.hero-visual.power-hero .photo-frame{
+  z-index:12;
+  width:190px;
+  height:238px;
+  right:4px;
+  bottom:12px;
+}
+.hero-visual.power-hero .code-card{
+  left:-34px;
+  right:auto;
+  top:18px;
+  bottom:auto;
+  z-index:8;
+  max-width:190px;
+}
+.hero-visual.power-hero .status-card{
+  right:-12px;
+  top:300px;
+  bottom:auto;
+  z-index:8;
+}
+@media(max-width:900px){
+  .hero-visual.power-hero .photo-frame{width:160px;height:200px;right:0;bottom:10px}
+  .hero-visual.power-hero .code-card{left:-8px;top:12px;max-width:175px}
+  .hero-visual.power-hero .status-card{right:-4px;top:265px}
+}
+@media(max-width:560px){
+  .hero-visual.power-hero .photo-frame{width:138px;height:172px;right:0;bottom:8px}
+  .hero-visual.power-hero .code-card{left:-3px;top:6px;max-width:158px;padding:9px 10px;font-size:.65rem}
+  .hero-visual.power-hero .status-card{right:0;top:225px;padding:9px 10px}
+}
+
+/* Crystal halo, centred behind the profile photo */
+.hero-visual.power-hero .cosmic-titan{left:0!important;right:0!important;top:0!important;bottom:0!important;margin:auto!important;width:min(520px,100%)!important;height:100%!important}

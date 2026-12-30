@@ -1,0 +1,35 @@
+/* One section per screen */
+html{scroll-snap-type:y mandatory}
+.screen{position:relative;display:flex;flex-direction:column;height:100vh;height:100dvh;overflow:hidden auto;scroll-snap-align:start;scroll-snap-stop:always}
+/* auto margins centre the content, and still let it scroll if it is too tall */
+.screen>*{flex-shrink:0;margin-block:auto}
+.screen .section{padding-block:32px}
+.screen .about,.screen.skills,.screen.contact{border:0}
+
+/* Home: menu bar + hero share the first screen */
+.home-screen>.nav{margin-block:0}
+.home-screen>.hero{flex:1 0 auto;margin-block:0;min-height:0;padding-block:20px 30px}
+
+/* Contact: footer sits at the bottom of the last screen */
+.contact>footer{margin-block:0}
+
+/* Projects by language: title and tabs stay put, the list scrolls inside */
+.lang-screen{overflow:hidden}
+.lang-screen>section{flex:1;min-height:0;margin-block:0;display:flex;flex-direction:column;padding-top:36px}
+.lang-screen .more-title{margin-top:0}
+.lang-screen .langs{margin:22px 0}
+.lang-body{flex:1;min-height:0;overflow:hidden auto;padding:8px 6px 32px}
+
+/* Phones: two skill cards per row so all six fit on one screen */
+@media(max-width:650px){
+  .screen .skill-grid{grid-template-columns:1fr 1fr;gap:10px}
+  .screen .skill-card{padding:14px}
+  .screen .skill-icon{width:34px;height:34px;margin-bottom:10px}
+  .screen .skill-card h3{font-size:1rem}
+  .screen .skill-card p{font-size:.78rem;line-height:1.5}
+  .screen .skill-type{margin-top:8px}
+  .screen .section-heading{margin:12px 0 18px}
+  .lang-screen .langs{gap:10px;margin:16px 0}
+  .lang-screen .lang{padding:9px 12px;gap:8px}
+  .lang-screen .lang i{width:32px;height:32px;font-size:1.2rem}
+}

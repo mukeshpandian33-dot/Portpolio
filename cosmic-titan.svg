@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 720" role="img" aria-label="Original collectible-style cosmic guardian holding a glowing violet crystal">
+<defs>
+ <linearGradient id="armor" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f2c5ff"/><stop offset=".28" stop-color="#9b5bd0"/><stop offset=".65" stop-color="#54277f"/><stop offset="1" stop-color="#241039"/></linearGradient>
+ <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0b6"/><stop offset=".35" stop-color="#d69b43"/><stop offset=".7" stop-color="#80501f"/><stop offset="1" stop-color="#f5d27b"/></linearGradient>
+ <radialGradient id="crystal"><stop stop-color="#fff"/><stop offset=".22" stop-color="#f3c7ff"/><stop offset=".55" stop-color="#c04cff"/><stop offset="1" stop-color="#6420a8"/></radialGradient>
+ <linearGradient id="cape" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6b2a9c"/><stop offset="1" stop-color="#180b2c"/></linearGradient>
+ <filter id="shine"><feGaussianBlur stdDeviation="13"/></filter>
+</defs>
+<!-- soft stage shadow --> <ellipse cx="252" cy="682" rx="170" ry="22" fill="#a34bff" opacity=".28" filter="url(#shine)"/>
+<!-- cape and body --> <path d="M158 354 Q85 408 75 650 L160 676 260 625 360 676 445 650 Q430 415 356 354Z" fill="url(#cape)" stroke="#a66ad4" stroke-width="5"/>
+<path d="M142 390 Q170 345 222 345 L298 345 Q350 345 378 390 L410 660 105 660Z" fill="url(#armor)" stroke="#d7a4f4" stroke-width="5"/>
+<!-- shoulder plates --> <path d="M135 385 Q88 350 92 420 L128 490 203 465 205 400Z M385 385 Q432 350 428 420 L392 490 317 465 315 400Z" fill="url(#metal)" stroke="#ffe4a1" stroke-width="5"/>
+<!-- chest emblem --> <path d="M260 390 L328 438 304 555 260 590 216 555 192 438Z" fill="#28143d" stroke="#e8bd72" stroke-width="8"/>
+<path d="M260 425 L296 450 283 520 260 542 237 520 224 450Z" fill="#8d4cb9" stroke="#f6d48a" stroke-width="5"/>
+<!-- neck --> <path d="M218 302 L302 302 315 380 260 408 205 380Z" fill="url(#armor)"/>
+<!-- head: distinct rounded toy-guardian silhouette --> <path d="M168 143 Q170 69 260 62 Q350 69 352 143 L341 267 Q330 330 260 350 Q190 330 179 267Z" fill="url(#armor)" stroke="#e0b9f6" stroke-width="6"/>
+<!-- side ear guards --> <path d="M174 178 L145 205 163 262 184 245Z M346 178 L375 205 357 262 336 245Z" fill="url(#metal)" stroke="#ffe1a0" stroke-width="4"/>
+<!-- brow, eyes and nose --> <path d="M190 190 Q220 166 246 188 L244 205 Q218 194 192 211Z M330 190 Q300 166 274 188 L276 205 Q302 194 328 211Z" fill="#271138"/>
+<ellipse cx="220" cy="218" rx="17" ry="8" fill="#a8f3ff"/><ellipse cx="300" cy="218" rx="17" ry="8" fill="#a8f3ff"/>
+<path d="M260 205 L245 267 260 278 275 267Z" fill="#542b75"/>
+<path d="M220 300 Q260 317 300 300" fill="none" stroke="#321546" stroke-width="11" stroke-linecap="round"/>
+<!-- brow crest, not a crown --> <path d="M205 126 L228 91 260 112 292 91 315 126" fill="none" stroke="url(#metal)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- left arm relaxed --> <path d="M143 410 Q105 440 119 510 L145 585 192 574 180 485 205 444Z" fill="url(#armor)" stroke="#d7a4f4" stroke-width="5"/>
+<path d="M128 520 L158 505 190 552 178 600 143 604 119 560Z" fill="url(#metal)" stroke="#f5d58c" stroke-width="5"/>
+<!-- raised right arm with crystal --> <path d="M370 407 Q412 392 431 431 L452 492 415 526 380 480Z" fill="url(#armor)" stroke="#d7a4f4" stroke-width="5"/>
+<path d="M390 450 L438 430 477 475 457 528 414 535 388 497Z" fill="url(#metal)" stroke="#ffe4a1" stroke-width="6"/>
+<!-- fingers curled around stone --> <path d="M407 488 Q425 470 440 488 M416 508 Q438 488 454 505 M432 522 Q449 510 461 521" fill="none" stroke="#74431f" stroke-width="9" stroke-linecap="round"/>
+<circle cx="449" cy="471" r="58" fill="#b64cff" opacity=".38" filter="url(#shine)"/>
+<path d="M449 425 L482 454 475 493 449 518 422 493 416 454Z" fill="url(#crystal)" stroke="#fff0ff" stroke-width="5"/>
+<path d="M449 425 L449 518 M416 454 L482 454 M422 493 L475 493" stroke="#fff" stroke-opacity=".58" stroke-width="2.5"/>
+<!-- boots --> <path d="M150 610 L242 610 235 679 132 679Z M278 610 L370 610 388 679 285 679Z" fill="#29133d" stroke="#d5a2f2" stroke-width="5"/>
+<path d="M137 654 L235 654 235 679 132 679Z M285 654 L382 654 388 679 285 679Z" fill="url(#metal)"/>
+</svg>

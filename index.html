@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mukesh - Java and Web Developer Portfolio">
+  <title>Mukesh | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="effects.css">
+  <link rel="stylesheet" href="screens.css">
+  <link rel="stylesheet" href="about.css">
+  <link rel="stylesheet" href="guide-nav.css">
+</head>
+<body>
+  <main>
+  <div class="screen home-screen" id="home">
+  <header class="nav wrap">
+    <a class="logo" href="#home">M<span>.</span></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="#contact">Let's talk <span>↗</span></a>
+  </header>
+
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse"></span> OPEN TO LEARNING & OPPORTUNITIES</p>
+        <h1>Hello, I'm<br><span>Mukesh.</span></h1>
+        <h2>Java & Web Developer</h2>
+        <p class="intro">I build useful applications with Java and web technologies. I enjoy solving problems, learning new tools, and turning ideas into working projects.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">View My Creations <span>↘</span></a>
+          <a class="button secondary" href="#contact">Contact me</a>
+        </div>
+        <div class="quick-facts"><span>Based in Coimbatore, India</span><span>•</span><span>Always learning</span></div>
+      </div>
+      <div class="hero-visual power-hero">
+        <div class="cosmic-titan" aria-hidden="true"><img src="hero-halo.svg" alt=""></div>
+        <div class="photo-frame">
+          <img src="profile-photo.png" alt="Mukesh profile photo" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+          <div class="photo-placeholder">M<span>.</span></div>
+        </div>
+        <div class="float-card code-card"><span class="code-dot"></span><span>POWERED BY CURIOSITY</span><strong>Java · JavaScript · Node.js</strong></div>
+        <div class="float-card status-card"><span class="status-mark">✦</span><div><strong>Curious mind</strong><small>Learning every day</small></div></div>
+        <div class="cube-wrap" aria-hidden="true"><div class="cube"><b>Java</b><b>JS</b><b>Py</b><b>Node</b><b>SQL</b><b>Git</b></div></div>
+      </div>
+    </section>
+
+  </div>
+
+    <div class="screen" id="about">
+    <section class="about section wrap">
+      <div class="about-bg" aria-hidden="true"><i></i><i></i><span>&lt;/&gt;</span><span>{ }</span><span>;</span><span>( )</span></div>
+      <div class="section-label">01 / ABOUT ME</div>
+      <div class="about-content">
+        <h2>Building skills.<br><span>Creating solutions.</span></h2>
+        <p>I am a developer interested in building software and web applications. I work with Java, JavaScript, basic Python, and Node.js. I also enjoy learning database concepts and writing clean, simple code.</p>
+        <p>My goal is to grow as a developer by building real projects, improving my problem-solving skills, and learning something new every day.</p>
+      </div>
+      <div class="about-side">
+        <div class="sk-grid">
+          <div class="sk" style="--i:0"><button type="button" class="sk-card mint" aria-pressed="false">
+            <span class="sk-face sk-front"><i aria-hidden="true">🧩</i><strong>Problem solving</strong><small aria-hidden="true">Flip ↻</small></span>
+            <span class="sk-face sk-back">Breaking a problem into small, clear steps.</span></button></div>
+          <div class="sk" style="--i:1"><button type="button" class="sk-card blue" aria-pressed="false">
+            <span class="sk-face sk-front"><i aria-hidden="true">⚙️</i><strong>Backend development</strong><small aria-hidden="true">Flip ↻</small></span>
+            <span class="sk-face sk-back">Java, Node.js and MySQL database connectivity.</span></button></div>
+          <div class="sk" style="--i:2"><button type="button" class="sk-card purple" aria-pressed="false">
+            <span class="sk-face sk-front"><i aria-hidden="true">🌐</i><strong>Web development</strong><small aria-hidden="true">Flip ↻</small></span>
+            <span class="sk-face sk-back">HTML, CSS and JavaScript for interactive pages.</span></button></div>
+          <div class="sk" style="--i:3"><button type="button" class="sk-card gold" aria-pressed="false">
+            <span class="sk-face sk-front"><i aria-hidden="true">🚀</i><strong>Continuous learning</strong><small aria-hidden="true">Flip ↻</small></span>
+            <span class="sk-face sk-back">Learning something new every day.</span></button></div>
+        </div>
+        <div class="terminal" aria-hidden="true"><span>&gt;</span> <b id="typed">learn → build → improve</b><em></em></div>
+      </div>
+    </section>
+
+    </div>
+
+    <div class="screen skills" id="skills">
+    <section class="section">
+      <div class="wrap">
+        <div class="section-label">02 / MY TOOLKIT</div>
+        <div class="section-heading"><h2>Skills I work with<span>.</span></h2><p>Tools and technologies I use while learning and building projects.</p></div>
+        <div class="skill-grid">
+          <article class="skill-card"><div class="skill-icon">J</div><h3>Java</h3><p>Core Java, OOPs, Collections, JDBC, and database connectivity.</p><span class="skill-type">Programming</span></article>
+          <article class="skill-card"><div class="skill-icon yellow">JS</div><h3>JavaScript</h3><p>Interactive web pages, DOM, events, and browser-side logic.</p><span class="skill-type">Frontend</span></article>
+          <article class="skill-card"><div class="skill-icon blue">Py</div><h3>Python</h3><p>Basic Python programming and problem-solving fundamentals.</p><span class="skill-type">Programming</span></article>
+          <article class="skill-card"><div class="skill-icon green">N</div><h3>Node.js</h3><p>Server-side JavaScript and backend application basics.</p><span class="skill-type">Backend</span></article>
+          <article class="skill-card"><div class="skill-icon purple">DB</div><h3>MySQL</h3><p>Tables, SQL queries, joins, and connecting applications to databases.</p><span class="skill-type">Database</span></article>
+          <article class="skill-card"><div class="skill-icon orange">⌘</div><h3>Tools & Concepts</h3><p>Git basics, REST API concepts, debugging, and code organisation.</p><span class="skill-type">Workflow</span></article>
+        </div>
+      </div>
+    </section>
+
+    </div>
+
+    <div class="screen" id="projects">
+    <section class="projects section wrap">
+      <div class="section-label">03 / SELECTED WORK</div>
+      <div class="section-heading"><h2>Top 5 projects<span>.</span></h2><p>A few things I have built or worked on while improving my development skills.</p></div>
+      <div class="showcase" aria-roledescription="carousel" aria-label="Top 5 projects">
+      <div class="stage-wrap">
+      <button type="button" class="side-arrow left" aria-label="Previous project">←</button>
+      <button type="button" class="side-arrow right" aria-label="Next project">→</button>
+      <div class="stage">
+<article class="slide">
+          <div class="project-art task-art"><span class="big-icon" aria-hidden="true">🔐</span></div>
+          <div class="project-info"><h3>Encryption</h3><p>Turns normal text into secret code using a keyword.</p><div class="chips"><span>Algorithm</span></div>
+            <details><summary>What I learned and what's next</summary><h4>What I learned</h4><ul><li>How a keyword shifts each letter</li><li>How to work with strings and loops</li></ul><h4>What I want to learn next</h4><ul><li>Modern encryption such as AES</li><li>Password hashing</li></ul></details><!-- LINK: Encryption (change href) -->
+            <div class="project-links"><a href="https://zs-cryptography-50049536694.development.catalystappsail.in/" target="_blank" rel="noopener">Open project</a></div></div>
+        </article>
+<article class="slide">
+          <div class="project-art task-art"><span class="big-icon" aria-hidden="true">📋</span></div>
+          <div class="project-info"><h3>Project Management</h3><p>Helps teams plan projects, task lists, milestones and activity.</p><div class="chips"><span>Node.js</span><span>Express</span><span>MySQL</span><span>Socket.IO</span></div>
+            <details><summary>What I learned and what's next</summary><h4>What I learned</h4><ul><li>How to build server routes with Express</li><li>How to send live updates with Socket.IO</li></ul><h4>What I want to learn next</h4><ul><li>Secure login with JWT</li><li>Cloud deployment</li></ul></details><!-- LINK: Project Management (change href) -->
+            <div class="project-links"><a href="https://worknest-50049534440.development.catalystappsail.in/landing.html" target="_blank" rel="noopener">Open project</a></div></div>
+        </article>
+<article data-code="cricket" class="slide">
+<div class="project-art pos-art"><span class="big-icon" aria-hidden="true">🏏</span></div>
+<div class="project-info"><h3>Cricket Game</h3><p>A console cricket tournament manager: create teams and players, generate matches, score both innings and view scorecards.</p><div class="chips"><span>Java</span></div>
+            
+            <div class="project-links"><a href="#code-cricket">View source code</a></div></div>
+        </article>
+<article class="slide">
+          <div class="project-art wx-art"><div class="wx" id="wx" data-w="sunny"><div class="orb"></div><div class="cloud"></div><div class="rain"></div><div class="wx-btns" aria-label="Preview weather scene"><button type="button" data-w="sunny" aria-pressed="true">Sunny</button><button type="button" data-w="cloudy" aria-pressed="false">Cloudy</button><button type="button" data-w="rainy" aria-pressed="false">Rainy</button></div></div></div>
+          <div class="project-info"><h3>Weather App</h3><p>A web app for checking the weather of a place in a clear, simple view. The buttons above preview its moods.</p><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><!-- LINK: Weather App (change href) -->
+            <div class="project-links"><a href="#" target="_blank" rel="noopener">Open project</a></div></div>
+        </article>
+<article class="slide">
+<div class="project-art map-art"><span class="big-icon" aria-hidden="true">🛒</span></div>
+<div class="project-info"><h3>Python E-commerce Project</h3><p>An online shopping project made with Python.</p><div class="chips"><span>Python</span></div>
+            <details><summary>What I learned and what's next</summary><h4>What I learned</h4><ul><li>How to plan products, carts and orders</li><li>How to write reusable Python code</li></ul><h4>What I want to learn next</h4><ul><li>Django</li><li>Online payment integration</li></ul></details><!-- LINK: Python E-commerce Project (change href) -->
+            <div class="project-links"><a href="#" target="_blank" rel="noopener">Open project</a></div></div>
+        </article>
+      </div>
+      </div>
+      <div class="controls"><button type="button" id="prev" aria-label="Previous project">←</button><span id="count" aria-live="polite"></span><button type="button" id="next" aria-label="Next project">→</button></div>
+    </div>
+    </section>
+    </div>
+
+    <div class="screen lang-screen" id="more-projects">
+    <section class="projects wrap">
+    <h2 class="more-title">Projects by language</h2>
+    <div class="langs" role="tablist"><button type="button" role="tab" class="lang" id="tab-JavaScript" aria-controls="set-JavaScript" aria-selected="true"><i class="js">JS</i>JavaScript<small>11</small></button><button type="button" role="tab" class="lang" id="tab-Java" aria-controls="set-Java" aria-selected="false"><i>☕</i>Java<small>4</small></button><button type="button" role="tab" class="lang" id="tab-Python" aria-controls="set-Python" aria-selected="false"><i>🐍</i>Python<small>3</small></button></div>
+<div class="lang-body">
+    <div id="viewer" class="viewer" hidden></div>
+<!-- JAVASCRIPT PROJECTS -->
+<div class="project-grid" role="tabpanel" id="set-JavaScript" aria-labelledby="tab-JavaScript">
+<article class="project-card">
+          <div class="project-art pos-art"><span class="big-icon" aria-hidden="true">📋</span></div>
+          <div class="project-info"><h3>Project Management</h3><p>Plan projects, task lists, milestones and activity.</p><div class="chips"><span>JavaScript</span></div>
+            <!-- LINK: Project Management (change href) -->
+            <div class="project-links"><a href="https://worknest-50049534440.development.catalystappsail.in/landing.html" target="_blank" rel="noopener">Open project</a></div></div>
+        </article>
+<article class="project-card">
+          <div class="project-art pos-art"><span class="big-icon" aria-hidden="true">⛅</span></div>
+          <div class="project-info"><h3>Weather App</h3><p>Check the weather in a clear, simple view.</p><div class="chips"><span>JavaScript</span></div>
+            <!-- LINK: Weather App (change href) -->
+            <div class="project-links"><a href="#" target="_blank" rel="noopener">Open project</a></div></div>
+        </article>
+<article class="project-card">
+          <div class="project-art rps-art"><div class="rps"><div class="rps-stage"><span id="you">✊</span><small>vs</small><span id="cpu">✊</span></div><p id="rpsResult" role="status">Pick a move to play</p><div class="rps-btns"><button type="button" data-move="0" aria-label="Rock">✊</button><button type="button" data-move="1" aria-label="Paper">✋</button><button type="button" data-move="2" aria-label="Scissors">✌️</button></div></div></div>
+          
+          <div class="project-info"><h3>Rock Paper Scissors</h3><p>Play a round against the computer.</p><div class="chips"><span>JavaScript</span></div>
+            <!-- LINK: Rock Paper Scissors (change href) -->
+            <div class="project-links"><a href="#" target="_blank" rel="noopener">Open project</a></div></div>
+        </article>
+<article class="project-card">
+          <div class="project-art pos-art"><span class="big-icon" aria-hidden="true">❌⭕</span></div>
+          <div class="project-info"><h3>Tic-Tac-Toe</h3><p>A two-player game of X and O.</p><div class="chips"><span>JavaScript</span></div>
+            <!-- LINK: Tic-Tac-Toe (change href) -->
+            <div class="project-links"><a href="https://mukeshpandian33-dot.github.io/InBuild-Method/" target="_blank" rel="noopener">Open project</a></div></div>
+        </article>
+<article class="project-card">
+          <div class="project-art pos-art"><span class="big-icon" aria-hidden="true">🍅</span></div>
+          <div class="project-info"><h3>Pomodoro App</h3><p>A timer for focused work sessions and breaks.</p><div class="chips"><span>JavaScript</span></div>
+            <!-- LINK: Pomodoro App (change href) -->
+            <div class="project-links"><a href="https://launch-ygdblqoi.onslate.in/launch.html" target="_blank" rel="noopener">Open project</a></div></div>
+        </article>
+<!-- <article class="project-card">
+          <div class="project-art pos-art"><span class="big-icon" aria-hidden="true">✅</span></div>
+          <div class="project-info"><h3>To-Do App</h3><p>Keep track of daily tasks.</p><div class="chips"><span>JavaScript</span></div>
+            <div class="project-links"><a href="#" target="_blank" rel="noopener">Open project</a></div></div>
+        </article> -->
+<article class="project-card">
+          <div class="project-art pos-art"><span class="big-icon" aria-hidden="true">🔑</span></div>
+          <div class="project-info"><h3>Password Generator</h3><p>Create random passwords.</p><div class="chips"><span>JavaScript</span></div>
+            <!-- LINK: Password Generator (change href) -->
+            <div class="project-links"><a href="#" target="_blank" rel="noopener">Open project</a></div></div>
+        </article>
+<article class="project-card">
+          <div class="project-art pos-art"><span class="big-icon" aria-hidden="true">⌨️</span></div>
+          <div class="project-info"><h3>Typing Test App</h3><p>Test your typing speed and accuracy.</p><div class="chips"><span>JavaScript</span></div>
+            <!-- LINK: Typing Test App (change href) -->
+            <div class="project-links"><a href="#" target="_blank" rel="noopener">Open project</a></div></div>
+        </article>
+<article class="project-card">
+          <div class="project-art pos-art"><span class="big-icon" aria-hidden="true">🚀</span></div>
+          <div class="project-info"><h3>Launch Counter</h3><p>A counter for launches.</p><div class="chips"><span>JavaScript</span></div>
+            <!-- LINK: Launch Counter (change href) -->
+            <div class="project-links"><a href="#" target="_blank" rel="noopener">Open project</a></div></div>
+        </article>
+<article class="project-card">
+          <div class="project-art pos-art"><span class="big-icon" aria-hidden="true">🃏</span></div>
+          <div class="project-info"><h3>Camicia</h3><p>A program based on the Camicia card game.</p><div class="chips"><span>JavaScript</span></div>
+            <!-- LINK: Camicia (change href) -->
+            <div class="project-links"><a href="#" target="_blank" rel="noopener">Open project</a></div></div>
+        </article>
+<!-- <article class="project-card">
+          <div class="project-art pos-art"><span class="big-icon" aria-hidden="true">📐</span></div>
+          <div class="project-info"><h3>Saddle Points</h3><p>Finds saddle points in a grid of numbers.</p><div class="chips"><span>JavaScript</span></div>
+            <div class="project-links"><a href="#" target="_blank" rel="noopener">Open project</a></div></div>
+        </article> -->
+</div>
+<!-- JAVA PROJECTS -->
+<div class="project-grid" role="tabpanel" id="set-Java" aria-labelledby="tab-Java" hidden>
+<article data-code="cricket" class="project-card">
+          <div class="project-art task-art"><span class="big-icon" aria-hidden="true">🏏</span></div>
+          <div class="project-info"><h3>Cricket Game</h3><p>A console cricket tournament manager: create teams and players, generate matches, score both innings and view scorecards.</p><div class="chips"><span>Java</span></div>
+            
+            <div class="project-links"><a href="#code-cricket">View source code</a></div></div>
+        </article>
+<article data-code="battle" class="project-card">
+          <div class="project-art task-art"><span class="big-icon" aria-hidden="true">🧙</span></div>
+          <div class="project-info"><h3>Wizards vs Warriors Game</h3><p>A short battle between a Wizard and a Warrior, showing inheritance and method overriding.</p><div class="chips"><span>Java</span></div>
+            
+            <div class="project-links"><a href="#code-battle">View source code</a></div></div>
+        </article>
+<article data-code="pokemon" class="project-card">
+          <div class="project-art task-art"><span class="big-icon" aria-hidden="true">⚡</span></div>
+          <div class="project-info"><h3>Pokémon Game</h3><p>A two-trainer, turn-based battle with attacks, defence, healing and a final scoreboard.</p><div class="chips"><span>Java</span></div>
+            
+            <div class="project-links"><a href="#code-pokemon">View source code</a></div></div>
+        </article>
+<article data-code="smart" class="project-card">
+          <div class="project-art task-art"><span class="big-icon" aria-hidden="true">📱</span></div>
+          <div class="project-info"><h3>The Smart Device</h3><p>A menu-driven smart home controller using abstract classes, interfaces and inheritance.</p><div class="chips"><span>Java</span></div>
+            
+            <div class="project-links"><a href="#code-smart">View source code</a></div></div>
+        </article>
+</div>
+<!-- PYTHON PROJECTS -->
+<div class="project-grid" role="tabpanel" id="set-Python" aria-labelledby="tab-Python" hidden>
+<article data-code="bank" class="project-card">
+          <div class="project-art map-art"><span class="big-icon" aria-hidden="true">🏦</span></div>
+          <div class="project-info"><h3>Bank</h3><p>A console banking system to open accounts, deposit, withdraw, check the balance and close an account.</p><div class="chips"><span>Python</span></div>
+            
+            <div class="project-links"><a href="#code-bank">View source code</a></div></div>
+        </article>
+<article data-code="hangman" class="project-card">
+          <div class="project-art map-art"><span class="big-icon" aria-hidden="true">🔤</span></div>
+          <div class="project-info"><h3>Hangman Game</h3><p>Guess the hidden word one letter at a time before your chances run out.</p><div class="chips"><span>Python</span></div>
+            
+            <div class="project-links"><a href="#code-hangman">View source code</a></div></div>
+        </article>
+<article data-code="pingpong" class="project-card">
+          <div class="project-art map-art"><span class="big-icon" aria-hidden="true">🏓</span></div>
+          <div class="project-info"><h3>Ping Pong Game</h3><p>A console puzzle where a ball moves left and right across a binary row, clearing the 1s.</p><div class="chips"><span>Python</span></div>
+            
+            <div class="project-links"><a href="#code-pingpong">View source code</a></div></div>
+        </article>
+</div>
+</div>
+    </section>
+    </div>
+
+    <div class="screen contact" id="contact">
+    <section class="section">
+      <div class="wrap contact-inner">
+        <div><div class="section-label">04 / GET IN TOUCH</div><h2>Got an idea? <br><span>Let's talk.</span></h2><p>I am happy to connect, learn, and discuss development opportunities.</p><a class="email-link" href="mailto:mukesh.sivanpandian@zohocorp.com">mukesh.sivanpandian@zohocorp.com ↗</a></div>
+        <form id="form">
+          <label>Your name<input name="name" placeholder="Enter your name" required></label>
+          <label>Your email<input name="email" type="email" placeholder="you@example.com" required></label>
+          <label>Your message<textarea name="message" rows="4" placeholder="Write your message..." required></textarea></label>
+          <button class="button primary" type="submit">Prepare email <span>↗</span></button>
+          <p id="status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  <footer class="wrap"><a class="logo" href="#home">M<span>.</span></a><p>Designed and built with curiosity by Mukesh.</p><a href="#home">Back to top ↑</a></footer>
+    </div>
+  </main>
+  <!-- Cosmic guide: character-led section navigation -->
+  <aside class="cosmic-guide" id="cosmicGuide" aria-label="Cosmic guide navigation">
+    <div class="guide-bubble" id="guideBubble" role="status">Welcome! I’ll guide you through Mukesh’s portfolio.</div>
+    <div class="guide-actions" aria-label="Choose a portfolio section">
+      <a href="#home" data-guide="home">Home</a>
+      <a href="#about" data-guide="about">About</a>
+      <a href="#skills" data-guide="skills">Skills</a>
+      <a href="#projects" data-guide="projects">Projects</a>
+      <a href="#contact" data-guide="contact">Contact</a>
+    </div>
+    <button class="guide-character" id="guideCharacter" type="button" aria-label="Show the next portfolio section">
+      <span class="guide-aura"></span><img src="cosmic-titan.svg" alt="Cosmic titan guide" />
+      <span class="guide-stone">✦</span>
+    </button>
+    <span class="guide-hint">TAP THE TITAN TO EXPLORE</span>
+  </aside>
+
+  <script src="script.js"></script>
+  <script src="guide-nav.js"></script>
+  <script src="powerstone-3d.js"></script>
+  <script src="effects.js"></script>
+  <script src="showcase.js"></script>
+  <script src="java-code.js"></script>
+  <script src="viewer.js"></script>
+  <script src="about.js"></script>
+  <script src="screens.js"></script>
+</body>
+</html>
